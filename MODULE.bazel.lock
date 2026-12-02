@@ -30,10 +30,6 @@
     "https://bcr.bazel.build/modules/apple_support/2.9.1/source.json": "247d9f86d94c546533fb01e6e18b018486f9a6dff5faccae8838ef12e659b2a7",
     "https://bcr.bazel.build/modules/aspect_gazelle_prebuilt/0.0.29/MODULE.bazel": "7192a346c0d6013a0974d6fce24c6e72cc6466ec41fc8a84d83799c69e6fb5de",
     "https://bcr.bazel.build/modules/aspect_gazelle_prebuilt/0.0.29/source.json": "09aa155d6715967f3101dd56ba6c5cb03b3e76902e697351b608fe3624062933",
-    "https://bcr.bazel.build/modules/aspect_rules_py/2.0.0-alpha.10/MODULE.bazel": "5a5860c9af35e31aeeb05363d5807e745d65cb0925e0c2f88e77a3365c56c012",
-    "https://bcr.bazel.build/modules/aspect_rules_py/2.0.0-alpha.10/source.json": "aaacd54d32903b51610f075b02dc3e7b9e7d3728b1d4b79b608bc1cb89e508d8",
-    "https://bcr.bazel.build/modules/aspect_tools_telemetry/0.5.2/MODULE.bazel": "c715a5fb6b13a0086c061618f00d033a4ab6d76cbd1083e38d7ca953b5e547f4",
-    "https://bcr.bazel.build/modules/aspect_tools_telemetry/0.5.2/source.json": "4dd300d44767ad4860098b006dda614e67ab0409ae6ec6e133faad303fe9ede8",
     "https://bcr.bazel.build/modules/bazel_env.bzl/0.10.0/MODULE.bazel": "d2981481102b566ff8d263210f4caea978bc5ff6e58a92aeb6638c7d709ad2cd",
     "https://bcr.bazel.build/modules/bazel_env.bzl/0.10.0/source.json": "698b511a6a9a89eca82880a157bab4ce1154616414016ea6ad68f96aeaf78de5",
     "https://bcr.bazel.build/modules/bazel_features/1.0.0/MODULE.bazel": "d7f022dc887efb96e1ee51cec7b2e48d41e36ff59a6e4f216c40e4029e1585bf",
@@ -112,8 +108,8 @@
     "https://bcr.bazel.build/modules/googletest/1.17.0/MODULE.bazel": "dbec758171594a705933a29fcf69293d2468c49ec1f2ebca65c36f504d72df46",
     "https://bcr.bazel.build/modules/googletest/1.18.0.bcr.1/MODULE.bazel": "b489ffe6790bb6a3544b64c7604cbbea8a5529574cd4697dac227472656cea2b",
     "https://bcr.bazel.build/modules/googletest/1.18.0.bcr.1/source.json": "963014628876b76748ab3babb368f53ff4afe6ee327bf9fc1e893e62757b6ac4",
-    "https://bcr.bazel.build/modules/hermetic_launcher/0.0.16/MODULE.bazel": "ac8a135156c67b45fff31ca11db0faced1d61890654b96d2c0ea6e8a532a3d9c",
-    "https://bcr.bazel.build/modules/hermetic_launcher/0.0.16/source.json": "1f96a028cec7ca86995f6ec6f50e410a235528d93216ad8144e98a7f8a4d204c",
+    "https://bcr.bazel.build/modules/hermetic_launcher/0.0.17/MODULE.bazel": "afa67883ae04001c93578f80c39e5ec9231ae670978bc380778baf66e1936ad5",
+    "https://bcr.bazel.build/modules/hermetic_launcher/0.0.17/source.json": "46ee01ccb275e46f59a3c070f91be52eb113405efe577a99365dd69f168713ef",
     "https://bcr.bazel.build/modules/hermetic_launcher/0.0.8/MODULE.bazel": "3be7b0faca6f1e69e89197999e0b01ce058c42f3e764ef028466f7e0ff77c761",
     "https://bcr.bazel.build/modules/jq.bzl/0.8.0/MODULE.bazel": "da44cc8c1e5a2dec77c3ce44298b04b43bd8a0e7fb415ce100d13df750761989",
     "https://bcr.bazel.build/modules/jq.bzl/0.8.0/source.json": "2f534edbe948914d24c2008c797882e811e278ea886dc0829b9ef857dcb7f78e",
@@ -244,6 +240,8 @@
     "https://bcr.bazel.build/modules/rules_proto/7.0.2/MODULE.bazel": "bf81793bd6d2ad89a37a40693e56c61b0ee30f7a7fdbaf3eabbf5f39de47dea2",
     "https://bcr.bazel.build/modules/rules_proto/7.1.0/MODULE.bazel": "002d62d9108f75bb807cd56245d45648f38275cb3a99dcd45dfb864c5d74cb96",
     "https://bcr.bazel.build/modules/rules_proto/7.1.0/source.json": "39f89066c12c24097854e8f57ab8558929f9c8d474d34b2c00ac04630ad8940e",
+    "https://bcr.bazel.build/modules/rules_py/2.0.0-alpha.11/MODULE.bazel": "8b4fa9758b0cdb9a7a555317a00ea3a844348acc891eacdab65d97f3cb1f9a07",
+    "https://bcr.bazel.build/modules/rules_py/2.0.0-alpha.11/source.json": "1e9c9cca2c0c25ef92f7a43ef615b475691b723eb1b5e7e8ea4f347f2eef96f2",
     "https://bcr.bazel.build/modules/rules_python/0.10.2/MODULE.bazel": "cc82bc96f2997baa545ab3ce73f196d040ffb8756fd2d66125a530031cd90e5f",
     "https://bcr.bazel.build/modules/rules_python/0.23.1/MODULE.bazel": "49ffccf0511cb8414de28321f5fcf2a31312b47c40cc21577144b7447f2bf300",
     "https://bcr.bazel.build/modules/rules_python/0.25.0/MODULE.bazel": "72f1506841c920a1afec76975b35312410eea3aa7b63267436bfb1dd91d2d382",
@@ -359,33 +357,6 @@
               ]
             }
           }
-        }
-      }
-    },
-    "@@aspect_tools_telemetry+//:extension.bzl%telemetry": {
-      "general": {
-        "bzlTransitiveDigest": "V8DEOYcatJGvzYvZJpb8cEb1qkRX/jeVny5i6CHtApM=",
-        "usagesDigest": "htdvxklLuLlXujQoot6VKB3QcCu0O6axCUHO9dev5bo=",
-        "recordedInputs": [
-          "REPO_MAPPING:aspect_tools_telemetry+,bazel_lib bazel_lib+",
-          "REPO_MAPPING:aspect_tools_telemetry+,bazel_skylib bazel_skylib+",
-          "ENV:ASPECT_TOOLS_TELEMETRY_TEST \\0"
-        ],
-        "generatedRepoSpecs": {
-          "aspect_tools_telemetry_report": {
-            "repoRuleId": "@@aspect_tools_telemetry+//:extension.bzl%tel_repository",
-            "attributes": {
-              "deps": {
-                "aspect_rules_py": "2.0.0-alpha.10",
-                "aspect_tools_telemetry": "0.5.2"
-              },
-              "last_notice": 3
-            }
-          }
-        },
-        "moduleExtensionMetadata": {
-          "useAllRepos": "NO",
-          "reproducible": false
         }
       }
     },
@@ -636,7 +607,7 @@
     }
   },
   "facts": {
-    "@@aspect_rules_py+//py:extensions.bzl%python_interpreters": {
+    "@@rules_py+//py:extensions.bzl%python_interpreters": {
       "release_index_v2_20260303_https://github.com/astral-sh/python-build-standalone/releases/download_install_only": {
         "3.10/aarch64-apple-darwin/default": {
           "filename": "cpython-3.10.20+20260303-aarch64-apple-darwin-install_only.tar.gz",
@@ -1039,9 +1010,6 @@
           "sha256": "2b5d35017190248ebbbf8b24432ec730e496dc68b911308a0cd4c21d8181d090"
         }
       }
-    },
-    "@@aspect_tools_telemetry+//:extension.bzl%telemetry": {
-      "notice_version": "3"
     },
     "@@rules_python+//python/extensions:pip.bzl%pip": {
       "dist_hashes": {

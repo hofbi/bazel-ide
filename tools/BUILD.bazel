@@ -1,8 +1,8 @@
-load("@aspect_rules_py//uv:defs.bzl", "py_console_script_binary")
 load("@bazel_env.bzl", "bazel_env")
 load("@bazelrc-preset.bzl", "bazelrc_preset")
 load("@buildozer//:buildozer.bzl", "BUILDOZER_LABEL")
 load("@multitool//:tools.bzl", MULTITOOL_TOOLS = "TOOLS")
+load("@rules_py//uv:defs.bzl", "py_console_script_binary")
 
 bazelrc_preset(
     name = "preset",
