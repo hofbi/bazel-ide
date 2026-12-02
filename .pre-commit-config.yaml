@@ -111,7 +111,7 @@ repos:
     rev: v3.22.0
     hooks:
       - id: pyupgrade
-        args: [--py312-plus]
+        args: [--py314-plus]
   - repo: https://github.com/python-jsonschema/check-jsonschema
     rev: 0.39.0
     hooks:

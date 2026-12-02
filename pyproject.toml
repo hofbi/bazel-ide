@@ -1,7 +1,7 @@
 [project]
 name = "bazel_ide"
 version = "0.0.0"
-requires-python = ">= 3.12"
+requires-python = ">= 3.14"
 dependencies = [
   "pytest",
   "pytest-sugar",
@@ -30,7 +30,7 @@ warn_unused_ignores = true
 [tool.ruff]
 fix = true
 unsafe-fixes = true
-target-version = "py312"
+target-version = "py314"
 line-length = 120
 
 [tool.ruff.lint]
