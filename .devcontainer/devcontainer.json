@@ -25,7 +25,7 @@
       ]
     },
     "ghcr.io/devcontainers-community/features/bazel:1": {
-      "bazelisk_version": "v1.28.1",
+      "bazelisk_version": "v1.31.0",
     },
     "ghcr.io/rocker-org/devcontainer-features/apt-packages:1": {
       "upgradePackages": true,
