@@ -27,6 +27,7 @@ common:actiond --genrule_strategy=remote
 common:actiond --remote_local_fallback=false
 common:actiond --remote_upload_local_results=false
 common:actiond --noremote_cache_compression
+common:actiond --jobs=HOST_CPUS
 
 common:actiond-mac --config=actiond
 common:actiond-mac --platforms=@llvm//platforms:linux_arm64_gnu.2.39
