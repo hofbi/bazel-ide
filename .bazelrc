@@ -19,6 +19,21 @@ common --@rules_py//py:python_version=3.14
 # https://github.com/aspect-build/rules_py/blob/main/docs/uv.md
 common --@python_deps//dep_group=bazel_ide
 
+# https://github.com/hermeticbuild/actiond#point-bazel-at-actiond
+common:actiond --remote_executor=grpc://127.0.0.1:8980
+common:actiond --remote_cache=grpc://127.0.0.1:8980
+common:actiond --spawn_strategy=remote
+common:actiond --genrule_strategy=remote
+common:actiond --remote_local_fallback=false
+common:actiond --remote_upload_local_results=false
+common:actiond --noremote_cache_compression
+common:actiond --jobs=HOST_CPUS
+
+common:actiond-mac --config=actiond
+common:actiond-mac --platforms=@llvm//platforms:linux_arm64_gnu.2.39
+common:actiond-mac --extra_execution_platforms=@llvm//platforms:linux_arm64_gnu.2.39
+common:actiond-mac --remote_default_exec_properties=libc=glibc2.39
+
 ########################
 # User preferences
 # Load any settings & overrides specific to the current user from `user.bazelrc`.
