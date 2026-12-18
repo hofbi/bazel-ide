@@ -30,6 +30,7 @@ sh_binary(
     env = {
         "ACTIOND_PATH": "$(rlocationpath @multitool//tools/actiond-binary)",
     },
+    use_bash_launcher = True,
     deps = ["@bazel_tools//tools/bash/runfiles"],
 )
 
